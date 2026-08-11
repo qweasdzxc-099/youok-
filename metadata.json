@@ -1,0 +1,6 @@
+{
+  "name": "小学全科智学乐园",
+  "description": "涵盖小学一至六年级语文、数学、英语全科知识点，包含生字拼音、古诗文、速算口算、英语词汇语法，并提供AI智能辅导、互动练习与错题本。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
